@@ -1,0 +1,3 @@
+SELECT '%%' || UPPER(SUBSTR('Sanjay Kumar',
+       INSTR('Sanjay Kumar', ' ') + 1)) || '%%' AS Last_Name
+FROM dual;
